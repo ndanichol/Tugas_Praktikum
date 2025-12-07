@@ -1,0 +1,169 @@
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Datang di BukuKita!</title>
+    <style>
+        /* CSS untuk styling dasar agar mirip dengan gambar */
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Styling untuk Header */
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #555;
+            text-align: center;
+            font-size: 1.2em;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Styling untuk Navigasi */
+        .nav-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .nav-container a {
+            text-decoration: none;
+            color: #0000ff; /* Warna tautan biru */
+            margin: 0 5px;
+            padding: 3px 5px;
+        }
+        .nav-container a:hover {
+            text-decoration: underline;
+        }
+
+        /* Styling untuk Kotak Konten (Untuk simulasi tampilan bagian Tentang Kami dan Hubungi Kami) */
+        .content-box {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* Styling untuk Form */
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 98%; /* Atur lebar agar memenuhi container */
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box; /* Agar padding tidak menambah lebar total */
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical; /* Hanya bisa diubah tingginya */
+        }
+
+        .radio-group, .checkbox-group {
+            margin-top: 15px;
+            font-weight: normal; /* Override label bold */
+        }
+
+        .radio-group label, .checkbox-group label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        input[type="submit"] {
+            background-color: #f0f0f0;
+            color: #333;
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+            cursor: pointer;
+            margin-top: 20px;
+            display: block;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Selamat Datang di BukuKita!</h1>
+    <h2>Toko Buku Online Terlengkap</h2>
+
+    <div class="nav-container">
+        [
+            <a href="beranda.html">Beranda</a>
+            |
+            <a href="katalog.html">Katalog</a>
+            |
+            <a href="promo.html">Promo</a>
+            |
+            <a href="tentang_kami.html">Tentang Kami</a>
+            |
+            <a href="kontak.html">Kontak</a>
+        ]
+    </div>
+
+    <h3>Tentang Kami</h3>
+    <div class="content-box">
+        <p>BukuKita adalah toko buku online yang didirikan sejak tahun 2020 dengan misi untuk menyebarkan literasi ke seluruh penjuru Indonesia. Kami percaya bahwa buku adalah jendela dunia, dan kami berkomitmen untuk menyediakan akses mudah dan terjangkau ke berbagai jenis buku berkualitas bagi semua kalangan.</p>
+        <p>Visi kami adalah menjadi platform toko buku online terdepan di Indonesia yang inovatif dan terpercaya.</p>
+    </div>
+
+    <h3>Hubungi Kami</h3>
+    <div class="content-box">
+        <form action="submit_form.php" method="POST">
+            <label for="nama_lengkap">Nama Lengkap:</label>
+            <input type="text" id="nama_lengkap" name="nama_lengkap" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="nomor_telepon">Nomor Telepon:</label>
+            <input type="tel" id="nomor_telepon" name="nomor_telepon">
+
+            <label for="topik_pesan">Topik Pesan:</label>
+            <select id="topik_pesan" name="topik_pesan">
+                <option value="pertanyaan_umum">Pertanyaan Umum</option>
+                <option value="pemesanan">Pemesanan</option>
+                <option value="kerjasama">Kerjasama</option>
+                <option value="lainnya">Lainnya</option>
+            </select>
+
+            <label for="pesan_anda">Pesan Anda:</label>
+            <textarea id="pesan_anda" name="pesan_anda" required></textarea>
+
+            <div class="radio-group">
+                <p>Bagaimana Anda Mengetahui Kami? (Pilih satu)</p>
+                <input type="radio" id="sosial_media" name="sumber_tahu" value="sosial_media" checked>
+                <label for="sosial_media">Media Sosial</label><br>
+
+                <input type="radio" id="mesin_pencari" name="sumber_tahu" value="mesin_pencari">
+                <label for="mesin_pencari">Mesin Pencari</label><br>
+
+                <input type="radio" id="rekomendasi_teman" name="sumber_tahu" value="rekomendasi_teman">
+                <label for="rekomendasi_teman">Rekomendasi Teman</label>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="setuju_syarat" name="setuju_syarat" value="ya" required>
+                <label for="setuju_syarat">Setujui Syarat & Ketentuan</label>
+            </div>
+
+            <input type="submit" value="Kirim Pesan">
+        </form>
+    </div>
+
+</body>
+</html>
